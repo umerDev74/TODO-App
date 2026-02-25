@@ -36,12 +36,6 @@ class _ProfileScreenState extends State<ProfileScreen> {
       email = userDoc['email'];
       isLoading = false;
     });
-    // } catch (e) {
-    //   isLoading = false;
-    //   ScaffoldMessenger.of(context).showSnackBar(
-    //     SnackBar(content: Text(e.toString())),
-    //   );
-    // }
   }
 
   @override

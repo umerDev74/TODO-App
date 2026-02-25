@@ -1,10 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:my_todo_app/view/components/buttons/onbording_button/letsstart_button.dart';
 import 'package:my_todo_app/view/components/text/onbording_text.dart';
-import 'package:my_todo_app/view/source/authscreens/signin_screen/signin_screen.dart';
 import 'package:my_todo_app/view/source/authscreens/signup_screen/signup_screen.dart';
-import 'package:my_todo_app/view/source/home_screens/home_screen.dart';
-import 'package:my_todo_app/view/source/onbordingscreen/splash_screen.dart';
 import 'package:my_todo_app/view/utills/app_colors/app_color.dart';
 
 class OnbordingScreen extends StatefulWidget {
